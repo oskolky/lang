@@ -1,0 +1,323 @@
+{
+  "be": {
+    "forms": {
+      "infinitive": "be",
+      "present_1sg": "am",
+      "present_3sg": "is",
+      "present_pl": "are",
+      "past_sg": "was",
+      "past_pl": "were",
+      "past_participle": "been",
+      "gerund": "being"
+    }
+  },
+
+  "beat": {
+    "forms": {
+      "present": "beat",
+      "past": "beat",
+      "past_participle": "beaten",
+      "gerund": "beating"
+    }
+  },
+
+  "become": {
+    "forms": {
+      "present": "become",
+      "past": "became",
+      "past_participle": "become",
+      "gerund": "becoming"
+    }
+  },
+
+  "begin": {
+    "forms": {
+      "present": "begin",
+      "past": "began",
+      "past_participle": "begun",
+      "gerund": "beginning"
+    }
+  },
+
+  "break": {
+    "forms": {
+      "present": "break",
+      "past": "broke",
+      "past_participle": "broken",
+      "gerund": "breaking"
+    }
+  },
+
+  "bring": {
+    "forms": {
+      "present": "bring",
+      "past": "brought",
+      "past_participle": "brought",
+      "gerund": "bringing"
+    }
+  },
+
+  "build": {
+    "forms": {
+      "present": "build",
+      "past": "built",
+      "past_participle": "built",
+      "gerund": "building"
+    }
+  },
+
+  "buy": {
+    "forms": {
+      "present": "buy",
+      "past": "bought",
+      "past_participle": "bought",
+      "gerund": "buying"
+    }
+  },
+
+  "choose": {
+    "forms": {
+      "present": "choose",
+      "past": "chose",
+      "past_participle": "chosen",
+      "gerund": "choosing"
+    }
+  },
+
+  "come": {
+    "forms": {
+      "present": "come",
+      "past": "came",
+      "past_participle": "come",
+      "gerund": "coming"
+    }
+  },
+
+  "do": {
+    "forms": {
+      "present": "do",
+      "3sg": "does",
+      "past": "did",
+      "past_participle": "done",
+      "gerund": "doing"
+    }
+  },
+
+  "drink": {
+    "forms": {
+      "present": "drink",
+      "past": "drank",
+      "past_participle": "drunk",
+      "gerund": "drinking"
+    }
+  },
+
+  "drive": {
+    "forms": {
+      "present": "drive",
+      "past": "drove",
+      "past_participle": "driven",
+      "gerund": "driving"
+    }
+  },
+
+  "eat": {
+    "forms": {
+      "present": "eat",
+      "past": "ate",
+      "past_participle": "eaten",
+      "gerund": "eating"
+    }
+  },
+
+  "fall": {
+    "forms": {
+      "present": "fall",
+      "past": "fell",
+      "past_participle": "fallen",
+      "gerund": "falling"
+    }
+  },
+
+  "feel": {
+    "forms": {
+      "present": "feel",
+      "past": "felt",
+      "past_participle": "felt",
+      "gerund": "feeling"
+    }
+  },
+
+  "find": {
+    "forms": {
+      "present": "find",
+      "past": "found",
+      "past_participle": "found",
+      "gerund": "finding"
+    }
+  },
+
+  "fly": {
+    "forms": {
+      "present": "fly",
+      "past": "flew",
+      "past_participle": "flown",
+      "gerund": "flying"
+    }
+  },
+
+  "forget": {
+    "forms": {
+      "present": "forget",
+      "past": "forgot",
+      "past_participle": "forgotten",
+      "gerund": "forgetting"
+    }
+  },
+
+  "get": {
+    "forms": {
+      "present": "get",
+      "past": "got",
+      "past_participle": "got",
+      "gerund": "getting"
+    }
+  },
+
+  "give": {
+    "forms": {
+      "present": "give",
+      "past": "gave",
+      "past_participle": "given",
+      "gerund": "giving"
+    }
+  },
+
+  "go": {
+    "forms": {
+      "present": "go",
+      "3sg": "goes",
+      "past": "went",
+      "past_participle": "gone",
+      "gerund": "going"
+    }
+  },
+
+  "have": {
+    "forms": {
+      "present": "have",
+      "3sg": "has",
+      "past": "had",
+      "past_participle": "had",
+      "gerund": "having"
+    }
+  },
+
+  "hear": {
+    "forms": {
+      "present": "hear",
+      "past": "heard",
+      "past_participle": "heard",
+      "gerund": "hearing"
+    }
+  },
+
+  "keep": {
+    "forms": {
+      "present": "keep",
+      "past": "kept",
+      "past_participle": "kept",
+      "gerund": "keeping"
+    }
+  },
+
+  "know": {
+    "forms": {
+      "present": "know",
+      "past": "knew",
+      "past_participle": "known",
+      "gerund": "knowing"
+    }
+  },
+
+  "leave": {
+    "forms": {
+      "present": "leave",
+      "past": "left",
+      "past_participle": "left",
+      "gerund": "leaving"
+    }
+  },
+
+  "make": {
+    "forms": {
+      "present": "make",
+      "past": "made",
+      "past_participle": "made",
+      "gerund": "making"
+    }
+  },
+
+  "meet": {
+    "forms": {
+      "present": "meet",
+      "past": "met",
+      "past_participle": "met",
+      "gerund": "meeting"
+    }
+  },
+
+  "run": {
+    "forms": {
+      "present": "run",
+      "past": "ran",
+      "past_participle": "run",
+      "gerund": "running"
+    }
+  },
+
+  "say": {
+    "forms": {
+      "present": "say",
+      "past": "said",
+      "past_participle": "said",
+      "gerund": "saying"
+    }
+  },
+
+  "see": {
+    "forms": {
+      "present": "see",
+      "past": "saw",
+      "past_participle": "seen",
+      "gerund": "seeing"
+    }
+  },
+
+  "take": {
+    "forms": {
+      "present": "take",
+      "past": "took",
+      "past_participle": "taken",
+      "gerund": "taking"
+    }
+  },
+
+  "think": {
+    "forms": {
+      "present": "think",
+      "past": "thought",
+      "past_participle": "thought",
+      "gerund": "thinking"
+    }
+  },
+
+  "write": {
+    "forms": {
+      "present": "write",
+      "past": "wrote",
+      "past_participle": "written",
+      "gerund": "writing"
+    }
+  }
+}

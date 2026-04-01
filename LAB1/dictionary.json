@@ -1,0 +1,5125 @@
+{
+  "afraid": {
+    "lemma": "afraid",
+    "stem": "afraid",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "again": {
+    "lemma": "again",
+    "stem": "again",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "ago": {
+    "lemma": "ago",
+    "stem": "ago",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "air": {
+    "lemma": "air",
+    "stem": "air",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "all": {
+    "lemma": "all",
+    "stem": "all",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "almost": {
+    "lemma": "almost",
+    "stem": "almost",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "alone": {
+    "lemma": "alone",
+    "stem": "alone",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "along": {
+    "lemma": "along",
+    "stem": "along",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "always": {
+    "lemma": "always",
+    "stem": "always",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "angry": {
+    "lemma": "angry",
+    "stem": "angry",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "animal": {
+    "lemma": "animal",
+    "stem": "animal",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "anything": {
+    "lemma": "anything",
+    "stem": "anything",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "anywhere": {
+    "lemma": "anywhere",
+    "stem": "anywhere",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "apart": {
+    "lemma": "apart",
+    "stem": "apart",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "apple": {
+    "lemma": "apple",
+    "stem": "apple",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "argo": {
+    "lemma": "argo",
+    "stem": "argo",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "argonaut": {
+    "lemma": "argonaut",
+    "stem": "argonaut",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "arm": {
+    "lemma": "arm",
+    "stem": "arm",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "around": {
+    "lemma": "around",
+    "stem": "around",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "as": {
+    "lemma": "as",
+    "stem": "as",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "asgard": {
+    "lemma": "asgard",
+    "stem": "asgard",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "ask": {
+    "lemma": "ask",
+    "stem": "ask",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "asleep": {
+    "lemma": "asleep",
+    "stem": "asleep",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "away": {
+    "lemma": "away",
+    "stem": "away",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "back": {
+    "lemma": "back",
+    "stem": "back",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bad": {
+    "lemma": "bad",
+    "stem": "bad",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "bag": {
+    "lemma": "bag",
+    "stem": "bag",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bare": {
+    "lemma": "bare",
+    "stem": "bare",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "barrel": {
+    "lemma": "barrel",
+    "stem": "barrel",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "basket": {
+    "lemma": "basket",
+    "stem": "basket",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "be": {
+    "lemma": "be",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "infinitive": "be",
+      "present_1sg": "am",
+      "present_3sg": "is",
+      "present_pl": "are",
+      "past_sg": "was",
+      "past_pl": "were",
+      "past_participle": "been",
+      "gerund": "being"
+    }
+  },
+  "beautiful": {
+    "lemma": "beautiful",
+    "stem": "beautiful",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "become": {
+    "lemma": "become",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "become",
+      "past": "became",
+      "past_participle": "become",
+      "gerund": "becoming"
+    }
+  },
+  "bed": {
+    "lemma": "bed",
+    "stem": "bed",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "begin": {
+    "lemma": "begin",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "begin",
+      "past": "began",
+      "past_participle": "begun",
+      "gerund": "beginning"
+    }
+  },
+  "bellow": {
+    "lemma": "bellow",
+    "stem": "bellow",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "best": {
+    "lemma": "best",
+    "stem": "best",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "big": {
+    "lemma": "big",
+    "stem": "big",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "bird": {
+    "lemma": "bird",
+    "stem": "bird",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bit": {
+    "lemma": "bit",
+    "stem": "bit",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bite": {
+    "lemma": "bite",
+    "stem": "bite",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "black": {
+    "lemma": "black",
+    "stem": "black",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "blaze": {
+    "lemma": "blaze",
+    "stem": "blaze",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "blew": {
+    "lemma": "blew",
+    "stem": "blew",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "blind": {
+    "lemma": "blind",
+    "stem": "blind",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "blood": {
+    "lemma": "blood",
+    "stem": "blood",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "blow": {
+    "lemma": "blow",
+    "stem": "blow",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "blowing": {
+    "lemma": "blowing",
+    "stem": "blowing",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "boat": {
+    "lemma": "boat",
+    "stem": "boat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "boy": {
+    "lemma": "boy",
+    "stem": "boy",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "braid": {
+    "lemma": "braid",
+    "stem": "braid",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "brass": {
+    "lemma": "brass",
+    "stem": "bras",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "brave": {
+    "lemma": "brave",
+    "stem": "brave",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "bread": {
+    "lemma": "bread",
+    "stem": "bread",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "break": {
+    "lemma": "break",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "break",
+      "past": "broke",
+      "past_participle": "broken",
+      "gerund": "breaking"
+    }
+  },
+  "breath": {
+    "lemma": "breath",
+    "stem": "breath",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bride": {
+    "lemma": "bride",
+    "stem": "bride",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bring": {
+    "lemma": "bring",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "bring",
+      "past": "brought",
+      "past_participle": "brought",
+      "gerund": "bringing"
+    }
+  },
+  "brok": {
+    "lemma": "brok",
+    "stem": "brok",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "broke": {
+    "lemma": "broke",
+    "stem": "broke",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "brother": {
+    "lemma": "brother",
+    "stem": "brother",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "brush": {
+    "lemma": "brush",
+    "stem": "brush",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "bug": {
+    "lemma": "bug",
+    "stem": "bug",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bull": {
+    "lemma": "bull",
+    "stem": "bull",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "bump": {
+    "lemma": "bump",
+    "stem": "bump",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "bunch": {
+    "lemma": "bunch",
+    "stem": "bunch",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "burn": {
+    "lemma": "burn",
+    "stem": "burn",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "bury": {
+    "lemma": "bury",
+    "stem": "bury",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "bush": {
+    "lemma": "bush",
+    "stem": "bush",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "busy": {
+    "lemma": "busy",
+    "stem": "busy",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "butter": {
+    "lemma": "butter",
+    "stem": "butter",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "buy": {
+    "lemma": "buy",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "buy",
+      "past": "bought",
+      "past_participle": "bought",
+      "gerund": "buying"
+    }
+  },
+  "cake": {
+    "lemma": "cake",
+    "stem": "cake",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "call": {
+    "lemma": "call",
+    "stem": "call",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "candle": {
+    "lemma": "candle",
+    "stem": "candle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "carriage": {
+    "lemma": "carriage",
+    "stem": "carriage",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "cat": {
+    "lemma": "cat",
+    "stem": "cat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "catch": {
+    "lemma": "catch",
+    "stem": "catch",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "chain": {
+    "lemma": "chain",
+    "stem": "chain",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "change": {
+    "lemma": "change",
+    "stem": "change",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "child": {
+    "lemma": "child",
+    "stem": "child",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "christmas": {
+    "lemma": "christmas",
+    "stem": "christma",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "city": {
+    "lemma": "city",
+    "stem": "city",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "claw": {
+    "lemma": "claw",
+    "stem": "claw",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "climb": {
+    "lemma": "climb",
+    "stem": "climb",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "close": {
+    "lemma": "close",
+    "stem": "close",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "cloth": {
+    "lemma": "cloth",
+    "stem": "cloth",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "clothes": {
+    "lemma": "clothes",
+    "stem": "clothe",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "cloud": {
+    "lemma": "cloud",
+    "stem": "cloud",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "coat": {
+    "lemma": "coat",
+    "stem": "coat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "colchis": {
+    "lemma": "colchis",
+    "stem": "colchi",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "cold": {
+    "lemma": "cold",
+    "stem": "cold",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "colder": {
+    "lemma": "colder",
+    "stem": "colder",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "collar": {
+    "lemma": "collar",
+    "stem": "collar",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "come": {
+    "lemma": "come",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "come",
+      "past": "came",
+      "past_participle": "come",
+      "gerund": "coming"
+    }
+  },
+  "cook": {
+    "lemma": "cook",
+    "stem": "cook",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "corner": {
+    "lemma": "corner",
+    "stem": "corner",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "course": {
+    "lemma": "course",
+    "stem": "course",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "creek": {
+    "lemma": "creek",
+    "stem": "creek",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "crook": {
+    "lemma": "crook",
+    "stem": "crook",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "cross": {
+    "lemma": "cross",
+    "stem": "cros",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "crown": {
+    "lemma": "crown",
+    "stem": "crown",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "cruel": {
+    "lemma": "cruel",
+    "stem": "cruel",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "cry": {
+    "lemma": "cry",
+    "stem": "cry",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "curly": {
+    "lemma": "curly",
+    "stem": "curly",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "cut": {
+    "lemma": "cut",
+    "stem": "cut",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "dark": {
+    "lemma": "dark",
+    "stem": "dark",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "daughter": {
+    "lemma": "daughter",
+    "stem": "daughter",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "day": {
+    "lemma": "day",
+    "stem": "day",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "dear": {
+    "lemma": "dear",
+    "stem": "dear",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "death": {
+    "lemma": "death",
+    "stem": "death",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "deep": {
+    "lemma": "deep",
+    "stem": "deep",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "die": {
+    "lemma": "die",
+    "stem": "die",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "dinner": {
+    "lemma": "dinner",
+    "stem": "dinner",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "dish": {
+    "lemma": "dish",
+    "stem": "dish",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "dizzy": {
+    "lemma": "dizzy",
+    "stem": "dizzy",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "do": {
+    "lemma": "do",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "do",
+      "3sg": "does",
+      "past": "did",
+      "past_participle": "done",
+      "gerund": "doing"
+    }
+  },
+  "door": {
+    "lemma": "door",
+    "stem": "door",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "dove": {
+    "lemma": "dove",
+    "stem": "dove",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "down": {
+    "lemma": "down",
+    "stem": "down",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "dragon": {
+    "lemma": "dragon",
+    "stem": "dragon",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "dress": {
+    "lemma": "dress",
+    "stem": "dres",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "drink": {
+    "lemma": "drink",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "drink",
+      "past": "drank",
+      "past_participle": "drunk",
+      "gerund": "drinking"
+    }
+  },
+  "drive": {
+    "lemma": "drive",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "drive",
+      "past": "drove",
+      "past_participle": "driven",
+      "gerund": "driving"
+    }
+  },
+  "duck": {
+    "lemma": "duck",
+    "stem": "duck",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "duckling": {
+    "lemma": "duckling",
+    "stem": "duckl",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "dwarf": {
+    "lemma": "dwarf",
+    "stem": "dwarf",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "eagle": {
+    "lemma": "eagle",
+    "stem": "eagle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "ear": {
+    "lemma": "ear",
+    "stem": "ear",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "eat": {
+    "lemma": "eat",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "eat",
+      "past": "ate",
+      "past_participle": "eaten",
+      "gerund": "eating"
+    }
+  },
+  "eats": {
+    "lemma": "eats",
+    "stem": "eats",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "egg": {
+    "lemma": "egg",
+    "stem": "egg",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "eggs": {
+    "lemma": "eggs",
+    "stem": "eggs",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "else": {
+    "lemma": "else",
+    "stem": "else",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "end": {
+    "lemma": "end",
+    "stem": "end",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "enough": {
+    "lemma": "enough",
+    "stem": "enough",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "even": {
+    "lemma": "even",
+    "stem": "even",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "evening": {
+    "lemma": "evening",
+    "stem": "evening",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "eye": {
+    "lemma": "eye",
+    "stem": "eye",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "face": {
+    "lemma": "face",
+    "stem": "face",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fairy": {
+    "lemma": "fairy",
+    "stem": "fairy",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "falcon": {
+    "lemma": "falcon",
+    "stem": "falcon",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fall": {
+    "lemma": "fall",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "fall",
+      "past": "fell",
+      "past_participle": "fallen",
+      "gerund": "falling"
+    }
+  },
+  "far": {
+    "lemma": "far",
+    "stem": "far",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "fast": {
+    "lemma": "fast",
+    "stem": "fast",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "faster": {
+    "lemma": "faster",
+    "stem": "faster",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "father": {
+    "lemma": "father",
+    "stem": "father",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "feather": {
+    "lemma": "feather",
+    "stem": "feather",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fell": {
+    "lemma": "fell",
+    "stem": "fell",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "felt": {
+    "lemma": "felt",
+    "stem": "felt",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "field": {
+    "lemma": "field",
+    "stem": "field",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fight": {
+    "lemma": "fight",
+    "stem": "fight",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "find": {
+    "lemma": "find",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "find",
+      "past": "found",
+      "past_participle": "found",
+      "gerund": "finding"
+    }
+  },
+  "fine": {
+    "lemma": "fine",
+    "stem": "fine",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "fire": {
+    "lemma": "fire",
+    "stem": "fire",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "first": {
+    "lemma": "first",
+    "stem": "first",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "fish": {
+    "lemma": "fish",
+    "stem": "fish",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fleece": {
+    "lemma": "fleece",
+    "stem": "fleece",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "flew": {
+    "lemma": "flew",
+    "stem": "flew",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "flower": {
+    "lemma": "flower",
+    "stem": "flower",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fly": {
+    "lemma": "fly",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "fly",
+      "past": "flew",
+      "past_participle": "flown",
+      "gerund": "flying"
+    }
+  },
+  "fold": {
+    "lemma": "fold",
+    "stem": "fold",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "fond": {
+    "lemma": "fond",
+    "stem": "fond",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "food": {
+    "lemma": "food",
+    "stem": "food",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "foot": {
+    "lemma": "foot",
+    "stem": "foot",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "forehead": {
+    "lemma": "forehead",
+    "stem": "forehead",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "fork": {
+    "lemma": "fork",
+    "stem": "fork",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "freeze": {
+    "lemma": "freeze",
+    "stem": "freeze",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "freyja": {
+    "lemma": "freyja",
+    "stem": "freyja",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "friend": {
+    "lemma": "friend",
+    "stem": "friend",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "frost": {
+    "lemma": "frost",
+    "stem": "frost",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "full": {
+    "lemma": "full",
+    "stem": "full",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "fun": {
+    "lemma": "fun",
+    "stem": "fun",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "garden": {
+    "lemma": "garden",
+    "stem": "garden",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "gate": {
+    "lemma": "gate",
+    "stem": "gate",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "get": {
+    "lemma": "get",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "get",
+      "past": "got",
+      "past_participle": "got",
+      "gerund": "getting"
+    }
+  },
+  "giant": {
+    "lemma": "giant",
+    "stem": "giant",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "giants": {
+    "lemma": "giants",
+    "stem": "giant",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "girl": {
+    "lemma": "girl",
+    "stem": "girl",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "give": {
+    "lemma": "give",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "give",
+      "past": "gave",
+      "past_participle": "given",
+      "gerund": "giving"
+    }
+  },
+  "glad": {
+    "lemma": "glad",
+    "stem": "glad",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "glass": {
+    "lemma": "glass",
+    "stem": "glas",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "go": {
+    "lemma": "go",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "go",
+      "3sg": "goes",
+      "past": "went",
+      "past_participle": "gone",
+      "gerund": "going"
+    }
+  },
+  "goat": {
+    "lemma": "goat",
+    "stem": "goat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "god": {
+    "lemma": "god",
+    "stem": "god",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "gold": {
+    "lemma": "gold",
+    "stem": "gold",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "golden": {
+    "lemma": "golden",
+    "stem": "golden",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "good": {
+    "lemma": "good",
+    "stem": "good",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "grandma": {
+    "lemma": "grandma",
+    "stem": "grandma",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "grass": {
+    "lemma": "grass",
+    "stem": "gras",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "greece": {
+    "lemma": "greece",
+    "stem": "greece",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "green": {
+    "lemma": "green",
+    "stem": "green",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "gretchen": {
+    "lemma": "gretchen",
+    "stem": "gretchen",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "ground": {
+    "lemma": "ground",
+    "stem": "ground",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "grow": {
+    "lemma": "grow",
+    "stem": "grow",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "growl": {
+    "lemma": "growl",
+    "stem": "growl",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hair": {
+    "lemma": "hair",
+    "stem": "hair",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hammer": {
+    "lemma": "hammer",
+    "stem": "hammer",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hand": {
+    "lemma": "hand",
+    "stem": "hand",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "handle": {
+    "lemma": "handle",
+    "stem": "handle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "happy": {
+    "lemma": "happy",
+    "stem": "happy",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "hard": {
+    "lemma": "hard",
+    "stem": "hard",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "harpy": {
+    "lemma": "harpy",
+    "stem": "harpy",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hat": {
+    "lemma": "hat",
+    "stem": "hat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "have": {
+    "lemma": "have",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "have",
+      "3sg": "has",
+      "past": "had",
+      "past_participle": "had",
+      "gerund": "having"
+    }
+  },
+  "head": {
+    "lemma": "head",
+    "stem": "head",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hear": {
+    "lemma": "hear",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "hear",
+      "past": "heard",
+      "past_participle": "heard",
+      "gerund": "hearing"
+    }
+  },
+  "helle": {
+    "lemma": "helle",
+    "stem": "helle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "help": {
+    "lemma": "help",
+    "stem": "help",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hen": {
+    "lemma": "hen",
+    "stem": "hen",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "here": {
+    "lemma": "here",
+    "stem": "here",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "herself": {
+    "lemma": "herself",
+    "stem": "herself",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hid": {
+    "lemma": "hid",
+    "stem": "hid",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hide": {
+    "lemma": "hide",
+    "stem": "hide",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "high": {
+    "lemma": "high",
+    "stem": "high",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "hill": {
+    "lemma": "hill",
+    "stem": "hill",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hit": {
+    "lemma": "hit",
+    "stem": "hit",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hold": {
+    "lemma": "hold",
+    "stem": "hold",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "home": {
+    "lemma": "home",
+    "stem": "home",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hood": {
+    "lemma": "hood",
+    "stem": "hood",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "horn": {
+    "lemma": "horn",
+    "stem": "horn",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "horse": {
+    "lemma": "horse",
+    "stem": "horse",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "house": {
+    "lemma": "house",
+    "stem": "house",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hug": {
+    "lemma": "hug",
+    "stem": "hug",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hungry": {
+    "lemma": "hungry",
+    "stem": "hungry",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "hunter": {
+    "lemma": "hunter",
+    "stem": "hunter",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "hurry": {
+    "lemma": "hurry",
+    "stem": "hurry",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "hurt": {
+    "lemma": "hurt",
+    "stem": "hurt",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "i": {
+    "lemma": "i",
+    "stem": "i",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "idun": {
+    "lemma": "idun",
+    "stem": "idun",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "invited": {
+    "lemma": "invited",
+    "stem": "invited",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "iron": {
+    "lemma": "iron",
+    "stem": "iron",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "jason": {
+    "lemma": "jason",
+    "stem": "jason",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "journey": {
+    "lemma": "journey",
+    "stem": "journey",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "juice": {
+    "lemma": "juice",
+    "stem": "juice",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "jump": {
+    "lemma": "jump",
+    "stem": "jump",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "just": {
+    "lemma": "just",
+    "stem": "just",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "keep": {
+    "lemma": "keep",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "keep",
+      "past": "kept",
+      "past_participle": "kept",
+      "gerund": "keeping"
+    }
+  },
+  "kick": {
+    "lemma": "kick",
+    "stem": "kick",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "kill": {
+    "lemma": "kill",
+    "stem": "kill",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "kind": {
+    "lemma": "kind",
+    "stem": "kind",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "king": {
+    "lemma": "king",
+    "stem": "king",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "kiss": {
+    "lemma": "kiss",
+    "stem": "kis",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "knew": {
+    "lemma": "knew",
+    "stem": "knew",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "knife": {
+    "lemma": "knife",
+    "stem": "knife",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "know": {
+    "lemma": "know",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "know",
+      "past": "knew",
+      "past_participle": "known",
+      "gerund": "knowing"
+    }
+  },
+  "lady": {
+    "lemma": "lady",
+    "stem": "lady",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "land": {
+    "lemma": "land",
+    "stem": "land",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "lap": {
+    "lemma": "lap",
+    "stem": "lap",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "large": {
+    "lemma": "large",
+    "stem": "large",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "last": {
+    "lemma": "last",
+    "stem": "last",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "laugh": {
+    "lemma": "laugh",
+    "stem": "laugh",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "laughed": {
+    "lemma": "laughed",
+    "stem": "laughed",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "lay": {
+    "lemma": "lay",
+    "stem": "lay",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "leaf": {
+    "lemma": "leaf",
+    "stem": "leaf",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "leave": {
+    "lemma": "leave",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "leave",
+      "past": "left",
+      "past_participle": "left",
+      "gerund": "leaving"
+    }
+  },
+  "left": {
+    "lemma": "left",
+    "stem": "left",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "leg": {
+    "lemma": "leg",
+    "stem": "leg",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "let": {
+    "lemma": "let",
+    "stem": "let",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "lie": {
+    "lemma": "lie",
+    "stem": "lie",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "lift": {
+    "lemma": "lift",
+    "stem": "lift",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "light": {
+    "lemma": "light",
+    "stem": "light",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "like": {
+    "lemma": "like",
+    "stem": "like",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "little": {
+    "lemma": "little",
+    "stem": "little",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "live": {
+    "lemma": "live",
+    "stem": "live",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "loki": {
+    "lemma": "loki",
+    "stem": "loki",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "long": {
+    "lemma": "long",
+    "stem": "long",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "look": {
+    "lemma": "look",
+    "stem": "look",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "lose": {
+    "lemma": "lose",
+    "stem": "lose",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "lot": {
+    "lemma": "lot",
+    "stem": "lot",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "love": {
+    "lemma": "love",
+    "stem": "love",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "lovely": {
+    "lemma": "lovely",
+    "stem": "lovely",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "lump": {
+    "lemma": "lump",
+    "stem": "lump",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "lying": {
+    "lemma": "lying",
+    "stem": "lying",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "make": {
+    "lemma": "make",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "make",
+      "past": "made",
+      "past_participle": "made",
+      "gerund": "making"
+    }
+  },
+  "mama": {
+    "lemma": "mama",
+    "stem": "mama",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "man": {
+    "lemma": "man",
+    "stem": "man",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "many": {
+    "lemma": "many",
+    "stem": "many",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "marble": {
+    "lemma": "marble",
+    "stem": "marble",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mark": {
+    "lemma": "mark",
+    "stem": "mark",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "match": {
+    "lemma": "match",
+    "stem": "match",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mead": {
+    "lemma": "mead",
+    "stem": "mead",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mean": {
+    "lemma": "mean",
+    "stem": "mean",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "meat": {
+    "lemma": "meat",
+    "stem": "meat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "medea": {
+    "lemma": "medea",
+    "stem": "medea",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "meet": {
+    "lemma": "meet",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "meet",
+      "past": "met",
+      "past_participle": "met",
+      "gerund": "meeting"
+    }
+  },
+  "men": {
+    "lemma": "men",
+    "stem": "men",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mile": {
+    "lemma": "mile",
+    "stem": "mile",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mill": {
+    "lemma": "mill",
+    "stem": "mill",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mischief": {
+    "lemma": "mischief",
+    "stem": "mischief",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "miss": {
+    "lemma": "miss",
+    "stem": "mis",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "money": {
+    "lemma": "money",
+    "stem": "money",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "morning": {
+    "lemma": "morning",
+    "stem": "morning",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "mother": {
+    "lemma": "mother",
+    "stem": "mother",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "move": {
+    "lemma": "move",
+    "stem": "move",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "much": {
+    "lemma": "much",
+    "stem": "much",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "myneedles": {
+    "lemma": "myneedles",
+    "stem": "myneedle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "nail": {
+    "lemma": "nail",
+    "stem": "nail",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "name": {
+    "lemma": "name",
+    "stem": "name",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "near": {
+    "lemma": "near",
+    "stem": "near",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "neck": {
+    "lemma": "neck",
+    "stem": "neck",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "necklace": {
+    "lemma": "necklace",
+    "stem": "necklace",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "needle": {
+    "lemma": "needle",
+    "stem": "needle",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "nest": {
+    "lemma": "nest",
+    "stem": "nest",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "never": {
+    "lemma": "never",
+    "stem": "never",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "next": {
+    "lemma": "next",
+    "stem": "next",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "nice": {
+    "lemma": "nice",
+    "stem": "nice",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "night": {
+    "lemma": "night",
+    "stem": "night",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "nobody": {
+    "lemma": "nobody",
+    "stem": "nobody",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "noise": {
+    "lemma": "noise",
+    "stem": "noise",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "noon": {
+    "lemma": "noon",
+    "stem": "noon",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "nose": {
+    "lemma": "nose",
+    "stem": "nose",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "not": {
+    "lemma": "not",
+    "stem": "not",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "now": {
+    "lemma": "now",
+    "stem": "now",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "nut": {
+    "lemma": "nut",
+    "stem": "nut",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "o": {
+    "lemma": "o",
+    "stem": "o",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "oak": {
+    "lemma": "oak",
+    "stem": "oak",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "odin": {
+    "lemma": "odin",
+    "stem": "odin",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "off": {
+    "lemma": "off",
+    "stem": "off",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "old": {
+    "lemma": "old",
+    "stem": "old",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "one": {
+    "lemma": "one",
+    "stem": "one",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "only": {
+    "lemma": "only",
+    "stem": "only",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "open": {
+    "lemma": "open",
+    "stem": "open",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "other": {
+    "lemma": "other",
+    "stem": "other",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "others": {
+    "lemma": "others",
+    "stem": "other",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "out": {
+    "lemma": "out",
+    "stem": "out",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "over": {
+    "lemma": "over",
+    "stem": "over",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "own": {
+    "lemma": "own",
+    "stem": "own",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "ox": {
+    "lemma": "ox",
+    "stem": "ox",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pale": {
+    "lemma": "pale",
+    "stem": "pale",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "papa": {
+    "lemma": "papa",
+    "stem": "papa",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "party": {
+    "lemma": "party",
+    "stem": "party",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pass": {
+    "lemma": "pass",
+    "stem": "pas",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "past": {
+    "lemma": "past",
+    "stem": "past",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "pat": {
+    "lemma": "pat",
+    "stem": "pat",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "pay": {
+    "lemma": "pay",
+    "stem": "pay",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "people": {
+    "lemma": "people",
+    "stem": "people",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pick": {
+    "lemma": "pick",
+    "stem": "pick",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "piece": {
+    "lemma": "piece",
+    "stem": "piece",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pig": {
+    "lemma": "pig",
+    "stem": "pig",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pigskin": {
+    "lemma": "pigskin",
+    "stem": "pigskin",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pile": {
+    "lemma": "pile",
+    "stem": "pile",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pine": {
+    "lemma": "pine",
+    "stem": "pine",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "place": {
+    "lemma": "place",
+    "stem": "place",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "plan": {
+    "lemma": "plan",
+    "stem": "plan",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "plant": {
+    "lemma": "plant",
+    "stem": "plant",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "play": {
+    "lemma": "play",
+    "stem": "play",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "please": {
+    "lemma": "please",
+    "stem": "please",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "plow": {
+    "lemma": "plow",
+    "stem": "plow",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "pocket": {
+    "lemma": "pocket",
+    "stem": "pocket",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pole": {
+    "lemma": "pole",
+    "stem": "pole",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pond": {
+    "lemma": "pond",
+    "stem": "pond",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "poor": {
+    "lemma": "poor",
+    "stem": "poor",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "porch": {
+    "lemma": "porch",
+    "stem": "porch",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pot": {
+    "lemma": "pot",
+    "stem": "pot",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "pretty": {
+    "lemma": "pretty",
+    "stem": "pretty",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "princess": {
+    "lemma": "princess",
+    "stem": "princes",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "proud": {
+    "lemma": "proud",
+    "stem": "proud",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "pull": {
+    "lemma": "pull",
+    "stem": "pull",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "push": {
+    "lemma": "push",
+    "stem": "push",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "put": {
+    "lemma": "put",
+    "stem": "put",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "rag": {
+    "lemma": "rag",
+    "stem": "rag",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "rain": {
+    "lemma": "rain",
+    "stem": "rain",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "ran": {
+    "lemma": "ran",
+    "stem": "ran",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "ready": {
+    "lemma": "ready",
+    "stem": "ready",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "real": {
+    "lemma": "real",
+    "stem": "real",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "red": {
+    "lemma": "red",
+    "stem": "red",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "ride": {
+    "lemma": "ride",
+    "stem": "ride",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "right": {
+    "lemma": "right",
+    "stem": "right",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "ring": {
+    "lemma": "ring",
+    "stem": "ring",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "roast": {
+    "lemma": "roast",
+    "stem": "roast",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "rock": {
+    "lemma": "rock",
+    "stem": "rock",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "room": {
+    "lemma": "room",
+    "stem": "room",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "row": {
+    "lemma": "row",
+    "stem": "row",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "rub": {
+    "lemma": "rub",
+    "stem": "rub",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "run": {
+    "lemma": "run",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "run",
+      "past": "ran",
+      "past_participle": "run",
+      "gerund": "running"
+    }
+  },
+  "sad": {
+    "lemma": "sad",
+    "stem": "sad",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "sail": {
+    "lemma": "sail",
+    "stem": "sail",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "salmon": {
+    "lemma": "salmon",
+    "stem": "salmon",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "same": {
+    "lemma": "same",
+    "stem": "same",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "sang": {
+    "lemma": "sang",
+    "stem": "sang",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "saw": {
+    "lemma": "saw",
+    "stem": "saw",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "say": {
+    "lemma": "say",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "say",
+      "past": "said",
+      "past_participle": "said",
+      "gerund": "saying"
+    }
+  },
+  "scratch": {
+    "lemma": "scratch",
+    "stem": "scratch",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "scream": {
+    "lemma": "scream",
+    "stem": "scream",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sea": {
+    "lemma": "sea",
+    "stem": "sea",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "seat": {
+    "lemma": "seat",
+    "stem": "seat",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "see": {
+    "lemma": "see",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "see",
+      "past": "saw",
+      "past_participle": "seen",
+      "gerund": "seeing"
+    }
+  },
+  "sell": {
+    "lemma": "sell",
+    "stem": "sell",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "send": {
+    "lemma": "send",
+    "stem": "send",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "servant": {
+    "lemma": "servant",
+    "stem": "servant",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "shake": {
+    "lemma": "shake",
+    "stem": "shake",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "share": {
+    "lemma": "share",
+    "stem": "share",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sheep": {
+    "lemma": "sheep",
+    "stem": "sheep",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "shin": {
+    "lemma": "shin",
+    "stem": "shin",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "shine": {
+    "lemma": "shine",
+    "stem": "shine",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "ship": {
+    "lemma": "ship",
+    "stem": "ship",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "shoe": {
+    "lemma": "shoe",
+    "stem": "shoe",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "short": {
+    "lemma": "short",
+    "stem": "short",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "show": {
+    "lemma": "show",
+    "stem": "show",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "sif": {
+    "lemma": "sif",
+    "stem": "sif",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sindre": {
+    "lemma": "sindre",
+    "stem": "sindre",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sing": {
+    "lemma": "sing",
+    "stem": "sing",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "sister": {
+    "lemma": "sister",
+    "stem": "sister",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sit": {
+    "lemma": "sit",
+    "stem": "sit",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "skin": {
+    "lemma": "skin",
+    "stem": "skin",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "sky": {
+    "lemma": "sky",
+    "stem": "sky",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sleep": {
+    "lemma": "sleep",
+    "stem": "sleep",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "slipper": {
+    "lemma": "slipper",
+    "stem": "slipper",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "smell": {
+    "lemma": "smell",
+    "stem": "smell",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "smoke": {
+    "lemma": "smoke",
+    "stem": "smoke",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "snow": {
+    "lemma": "snow",
+    "stem": "snow",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "so": {
+    "lemma": "so",
+    "stem": "so",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "soft": {
+    "lemma": "soft",
+    "stem": "soft",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "somebody": {
+    "lemma": "somebody",
+    "stem": "somebody",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "something": {
+    "lemma": "something",
+    "stem": "something",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "soon": {
+    "lemma": "soon",
+    "stem": "soon",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "sorry": {
+    "lemma": "sorry",
+    "stem": "sorry",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "spear": {
+    "lemma": "spear",
+    "stem": "spear",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "splash": {
+    "lemma": "splash",
+    "stem": "splash",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "spoil": {
+    "lemma": "spoil",
+    "stem": "spoil",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "stall": {
+    "lemma": "stall",
+    "stem": "stall",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "stand": {
+    "lemma": "stand",
+    "stem": "stand",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "star": {
+    "lemma": "star",
+    "stem": "star",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "stay": {
+    "lemma": "stay",
+    "stem": "stay",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "step": {
+    "lemma": "step",
+    "stem": "step",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "stick": {
+    "lemma": "stick",
+    "stem": "stick",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "still": {
+    "lemma": "still",
+    "stem": "still",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "stone": {
+    "lemma": "stone",
+    "stem": "stone",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "stop": {
+    "lemma": "stop",
+    "stem": "stop",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "story": {
+    "lemma": "story",
+    "stem": "story",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "stove": {
+    "lemma": "stove",
+    "stem": "stove",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "strange": {
+    "lemma": "strange",
+    "stem": "strange",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "street": {
+    "lemma": "street",
+    "stem": "street",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "string": {
+    "lemma": "string",
+    "stem": "string",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "strong": {
+    "lemma": "strong",
+    "stem": "strong",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "stuck": {
+    "lemma": "stuck",
+    "stem": "stuck",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "such": {
+    "lemma": "such",
+    "stem": "such",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "suit": {
+    "lemma": "suit",
+    "stem": "suit",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "summer": {
+    "lemma": "summer",
+    "stem": "summer",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sunshine": {
+    "lemma": "sunshine",
+    "stem": "sunshine",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "supper": {
+    "lemma": "supper",
+    "stem": "supper",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "swam": {
+    "lemma": "swam",
+    "stem": "swam",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "swan": {
+    "lemma": "swan",
+    "stem": "swan",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "sweet": {
+    "lemma": "sweet",
+    "stem": "sweet",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "swim": {
+    "lemma": "swim",
+    "stem": "swim",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "sword": {
+    "lemma": "sword",
+    "stem": "sword",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "table": {
+    "lemma": "table",
+    "stem": "table",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "take": {
+    "lemma": "take",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "take",
+      "past": "took",
+      "past_participle": "taken",
+      "gerund": "taking"
+    }
+  },
+  "talk": {
+    "lemma": "talk",
+    "stem": "talk",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "tame": {
+    "lemma": "tame",
+    "stem": "tame",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "tap": {
+    "lemma": "tap",
+    "stem": "tap",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "tear": {
+    "lemma": "tear",
+    "stem": "tear",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "teeth": {
+    "lemma": "teeth",
+    "stem": "teeth",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "tell": {
+    "lemma": "tell",
+    "stem": "tell",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "thank": {
+    "lemma": "thank",
+    "stem": "thank",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "then": {
+    "lemma": "then",
+    "stem": "then",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "there": {
+    "lemma": "there",
+    "stem": "there",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "thing": {
+    "lemma": "thing",
+    "stem": "thing",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "think": {
+    "lemma": "think",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "think",
+      "past": "thought",
+      "past_participle": "thought",
+      "gerund": "thinking"
+    }
+  },
+  "thirsty": {
+    "lemma": "thirsty",
+    "stem": "thirsty",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "thor": {
+    "lemma": "thor",
+    "stem": "thor",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "thought": {
+    "lemma": "thought",
+    "stem": "thought",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "throw": {
+    "lemma": "throw",
+    "stem": "throw",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "thrym": {
+    "lemma": "thrym",
+    "stem": "thrym",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "thumb": {
+    "lemma": "thumb",
+    "stem": "thumb",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "tie": {
+    "lemma": "tie",
+    "stem": "tie",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "tight": {
+    "lemma": "tight",
+    "stem": "tight",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "time": {
+    "lemma": "time",
+    "stem": "time",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "tired": {
+    "lemma": "tired",
+    "stem": "tired",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "together": {
+    "lemma": "together",
+    "stem": "together",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "too": {
+    "lemma": "too",
+    "stem": "too",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "touch": {
+    "lemma": "touch",
+    "stem": "touch",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "tree": {
+    "lemma": "tree",
+    "stem": "tree",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "try": {
+    "lemma": "try",
+    "stem": "try",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "turkey": {
+    "lemma": "turkey",
+    "stem": "turkey",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "turn": {
+    "lemma": "turn",
+    "stem": "turn",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "ugly": {
+    "lemma": "ugly",
+    "stem": "ugly",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "untie": {
+    "lemma": "untie",
+    "stem": "untie",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "untied": {
+    "lemma": "untied",
+    "stem": "untied",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "up": {
+    "lemma": "up",
+    "stem": "up",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "vail": {
+    "lemma": "vail",
+    "stem": "vail",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "very": {
+    "lemma": "very",
+    "stem": "very",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "voice": {
+    "lemma": "voice",
+    "stem": "voice",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wagon": {
+    "lemma": "wagon",
+    "stem": "wagon",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wake": {
+    "lemma": "wake",
+    "stem": "wake",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "walk": {
+    "lemma": "walk",
+    "stem": "walk",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "wall": {
+    "lemma": "wall",
+    "stem": "wall",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "want": {
+    "lemma": "want",
+    "stem": "want",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "warm": {
+    "lemma": "warm",
+    "stem": "warm",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "water": {
+    "lemma": "water",
+    "stem": "water",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "waterlike": {
+    "lemma": "waterlike",
+    "stem": "waterlike",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "way": {
+    "lemma": "way",
+    "stem": "way",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "well": {
+    "lemma": "well",
+    "stem": "well",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "whip": {
+    "lemma": "whip",
+    "stem": "whip",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "whirl": {
+    "lemma": "whirl",
+    "stem": "whirl",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "white": {
+    "lemma": "white",
+    "stem": "white",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "whole": {
+    "lemma": "whole",
+    "stem": "whole",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "wife": {
+    "lemma": "wife",
+    "stem": "wife",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wild": {
+    "lemma": "wild",
+    "stem": "wild",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "wind": {
+    "lemma": "wind",
+    "stem": "wind",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "window": {
+    "lemma": "window",
+    "stem": "window",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wing": {
+    "lemma": "wing",
+    "stem": "wing",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "woke": {
+    "lemma": "woke",
+    "stem": "woke",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wolf": {
+    "lemma": "wolf",
+    "stem": "wolf",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "woman": {
+    "lemma": "woman",
+    "stem": "woman",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "wonderful": {
+    "lemma": "wonderful",
+    "stem": "wonderful",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "wood": {
+    "lemma": "wood",
+    "stem": "wood",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "work": {
+    "lemma": "work",
+    "stem": "work",
+    "pos": "verb",
+    "endings": {
+      "present": "",
+      "3sg": "s",
+      "past": "ed",
+      "gerund": "ing"
+    }
+  },
+  "yard": {
+    "lemma": "yard",
+    "stem": "yard",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "year": {
+    "lemma": "year",
+    "stem": "year",
+    "pos": "noun",
+    "endings": {
+      "singular": "",
+      "plural": "s"
+    }
+  },
+  "yet": {
+    "lemma": "yet",
+    "stem": "yet",
+    "pos": "adverb",
+    "endings": {
+      "base": "",
+      "comparative": "more",
+      "superlative": "most"
+    }
+  },
+  "young": {
+    "lemma": "young",
+    "stem": "young",
+    "pos": "adjective",
+    "endings": {
+      "base": "",
+      "comparative": "er",
+      "superlative": "est"
+    }
+  },
+  "beat": {
+    "lemma": "beat",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "beat",
+      "past": "beat",
+      "past_participle": "beaten",
+      "gerund": "beating"
+    }
+  },
+  "build": {
+    "lemma": "build",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "build",
+      "past": "built",
+      "past_participle": "built",
+      "gerund": "building"
+    }
+  },
+  "choose": {
+    "lemma": "choose",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "choose",
+      "past": "chose",
+      "past_participle": "chosen",
+      "gerund": "choosing"
+    }
+  },
+  "feel": {
+    "lemma": "feel",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "feel",
+      "past": "felt",
+      "past_participle": "felt",
+      "gerund": "feeling"
+    }
+  },
+  "forget": {
+    "lemma": "forget",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "forget",
+      "past": "forgot",
+      "past_participle": "forgotten",
+      "gerund": "forgetting"
+    }
+  },
+  "write": {
+    "lemma": "write",
+    "stem": null,
+    "pos": "verb",
+    "irregular": true,
+    "forms": {
+      "present": "write",
+      "past": "wrote",
+      "past_participle": "written",
+      "gerund": "writing"
+    }
+  }
+}
